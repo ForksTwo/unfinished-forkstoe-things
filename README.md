@@ -26,3 +26,9 @@ So yeah that's why I made this just to put in old things that were never finishe
 I know this isn't the best place to archive things but it could work
 
 I hope you understand :)
+
+### links
+- this readme
+- [art](https://github.com/ForksTwo/unfinished-forkstoe-things/blob/main/drawings.md)
+- [forkstoe plans](https://github.com/ForksTwo/unfinished-forkstoe-things/blob/main/forkstoe%20plans.md)
+- [copypasta archive](https://gdoc.pub/doc/e/2PACX-1vRJByyQgu7R3N4L3uIizuZVJdcfh2Vjv1gAsgQ1HF2gfLuHvy0XU_PSLCCEj2vqlmiggT_IAy-693wN)
