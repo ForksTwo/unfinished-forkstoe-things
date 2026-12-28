@@ -17,6 +17,12 @@
 </p>
 
 <p align="center">
+  <img src="https://forkstwo.neocities.org/images/archived%20art/Untitled240.png" width="400">
+  <br>
+  <em>Profile picture I made for him but never finished it because it was around the time he was gone.</em>
+</p>
+
+<p align="center">
   <img src="https://forkstwo.neocities.org/images/archived%20art/Untitled249.png" width="400">
   <br>
   <em>Into the weezer spyerverse... I completed this once and posted it on twitter but I was so shy about it and so I took down the completed version and it's lost. The sketch is what I have. Who knows I might remake it soon :D</em>
