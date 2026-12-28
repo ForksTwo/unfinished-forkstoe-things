@@ -29,6 +29,12 @@
 </p>
 
 <p align="center">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-16%20at%208.16.14%E2%80%AFPM.png" width="400">
+  <br>
+  <em>ayo</em>
+</p>
+
+<p align="center">
   <img src="https://forkstwo.neocities.org/images/archived%20art/happy-and-sad%20(1).png" width="400">
   <br>
   <em>Forms of you-know-who. Don't ask why he looks like that, remember that was my art style in early 2025.</em>
