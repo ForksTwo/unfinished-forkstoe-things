@@ -1,6 +1,8 @@
 # unfinished forkstoe things
 ### this repository isn't mostly forkstoe things. it's about other stuff i planned in 2024.
 
+Read this vvv
+
 > So around mid-2024 I made forkstoe. It is based on 4x2, an old fusion OC I made of four, x, and two in 2021 which is also the name I have today (ForksTwo). forkstoe is a horrible quality version of 4x2 and it's based on the zaza OSC skins that people made. No one really interacted with forkstoe (me) at first but over time they got used to forkstoe being in the OSC area and so I was a well known figure as forkstoe. I genuinely did not have any other object show related skin other than forkstoe so I had to call it off as that.
 >
 > If you remember me from September 2024, I was in the whole weezer thing that got people upvotes and hit tweets. I had to live both lives as forkstoe and Patrick Wilson at the same time, and people began to become aware of both of my identities. I liked the fame, so I brought my friend that time with me so I could take him out of the distress that people posted us without our permission.
@@ -20,3 +22,7 @@
 > I regret everything
 
 So yeah that's why I made this just to put in old things that were never finished. No one would care about it anymore because this is all in the past and I'm just really homesick for that time.
+
+I know this isn't the best place to archive things but it could work
+
+I hope you understand :)
