@@ -41,6 +41,12 @@
 </p>
 
 <p align="center">
+  <img src="https://forkstwo.neocities.org/images/archived%20art/Screenshot%202026-12-30%20at%208.37.45%E2%80%AFPM.png" width="400">
+  <br>
+  <em>New reference version, but sadly he isn't here to see this. Thank you for being my friend. </em>
+</p>
+
+<p align="center">
   <img src="https://forkstwo.neocities.org/images/archived%20art/forkstwo__mrhns_by_spuntunetime_dj15gmp.png" width="400">
   <br>
   <em>Fanart from deviantart that was left unnoticed by neither of us for a long time. I finally discovered it around November 2026 and honestly I'm sad. I like how he's drawn with legs and pants because he didn't put pants on his original skins. When I drew him I often avoided his legs. Too bad this is actual fanart of his oc that is not from me</em>
