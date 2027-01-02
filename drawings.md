@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/images/archived%20art/Untitled249.png" width="400">
+  <img src="https://forkstwo.neocities.org/images/archived%20art/Untitled249.png" width="1000">
   <br>
   <em>Into the weezer spyerverse... I completed this once and posted it on twitter but I was so shy about it and so I took down the completed version and it's lost. The sketch is what I have. Who knows I might remake it soon :D</em>
 </p>
@@ -44,6 +44,12 @@
   <img src="https://forkstwo.neocities.org/images/archived%20art/Screenshot%202026-12-30%20at%208.37.45%E2%80%AFPM.png" width="400">
   <br>
   <em>New reference version, but sadly he isn't here to see this. Thank you for being my friend. </em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202027-01-03%20at%201.28.36%E2%80%AFAM.png" width="1000">
+  <br>
+  <em>FULLER VERSION. but like. not fully complete</em>
 </p>
 
 <p align="center">
